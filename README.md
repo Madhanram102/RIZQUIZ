@@ -9,7 +9,7 @@ This contains everything you need to run your app locally.
 View your app in AI Studio: https://ai.studio/apps/e196cfae-72b9-4fd4-bc8f-b382b282db3d
 
 ## Run Locally 
-
+Built with React and TypeScript.
 **Prerequisites:**  Node.js
 
 
